@@ -256,25 +256,6 @@
       "revision": "2b93b842199f842f"
     },
     {
-      "id": "1uTuvpfrWjSg4jFEhVIKmNxr7h9FgIXzK",
-      "name": "Problematika Sosial Dunia Modern.pdf",
-      "mimeType": "application/pdf",
-      "sourceRevision": "9d006c70881b3b87",
-      "modifiedTime": "2026-10-15T09:37:13.225Z",
-      "size": 5653501,
-      "cover": {
-        "path": "library-data/covers/1uTuvpfrWjSg4jFEhVIKmNxr7h9FgIXzK-b1138f5253d388cf.jpg",
-        "width": 600,
-        "height": 473,
-        "type": "image/jpeg",
-        "bytes": 92485
-      },
-      "status": "ready",
-      "coverMethod": "drive-thumbnail",
-      "attempts": 0,
-      "revision": "82f2307aceb50b83"
-    },
-    {
       "id": "13wtZtAAWl9YBFth-dyZaEg6P26pFCpDq",
       "name": "Sebuah Seni untuk Bersikap Bodo Amat -- Mark Manson -- ( RCS.CBS ).pdf",
       "mimeType": "application/pdf",
@@ -427,6 +408,6 @@
       "revision": "80621ee5638af0a8"
     }
   ],
-  "checkedAt": "2026-12-07T00:40:35Z",
-  "updatedAt": "2026-12-07T00:40:35Z"
+  "checkedAt": "2026-12-07T09:01:43Z",
+  "updatedAt": "2026-12-07T09:01:43Z"
 }
