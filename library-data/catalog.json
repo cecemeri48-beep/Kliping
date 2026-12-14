@@ -142,25 +142,6 @@
       "revision": "31038bc6d8782ff5"
     },
     {
-      "id": "12xYVgKA6pcjBRnsN57wd5XA3QSeqXrcK",
-      "name": "Hiking and Climbing -- Jeremy Evans Martin 710-20-Rupert White Studio Smillie -.pdf",
-      "mimeType": "application/pdf",
-      "sourceRevision": "39cb6b4e51824663",
-      "modifiedTime": "2026-10-16T08:00:21.587Z",
-      "size": 10584690,
-      "cover": {
-        "path": "library-data/covers/12xYVgKA6pcjBRnsN57wd5XA3QSeqXrcK-44c9a997d71f65d4.jpg",
-        "width": 600,
-        "height": 924,
-        "type": "image/jpeg",
-        "bytes": 189632
-      },
-      "status": "ready",
-      "coverMethod": "drive-thumbnail",
-      "attempts": 0,
-      "revision": "e4549aed18a18f8e"
-    },
-    {
       "id": "1aeyOZY7p2wE0Y4O9Sz8wNgYd8Ocua3S1",
       "name": "Hujan Bulan Juni (Indonesian Edition) -- Sapardi Djoko Damono.pdf",
       "mimeType": "application/pdf",
@@ -427,6 +408,6 @@
       "revision": "80621ee5638af0a8"
     }
   ],
-  "checkedAt": "2026-12-13T02:01:55Z",
-  "updatedAt": "2026-12-13T02:01:55Z"
+  "checkedAt": "2026-12-14T06:27:15Z",
+  "updatedAt": "2026-12-14T06:27:15Z"
 }
