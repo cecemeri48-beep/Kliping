@@ -148,9 +148,6 @@
       "sourceRevision": "39cb6b4e51824663",
       "modifiedTime": "2026-10-16T08:00:21.587Z",
       "size": 10584690,
-      "status": "ready",
-      "coverMethod": "drive-thumbnail",
-      "attempts": 0,
       "cover": {
         "path": "library-data/covers/12xYVgKA6pcjBRnsN57wd5XA3QSeqXrcK-44c9a997d71f65d4.jpg",
         "width": 600,
@@ -158,6 +155,9 @@
         "type": "image/jpeg",
         "bytes": 189632
       },
+      "status": "ready",
+      "coverMethod": "drive-thumbnail",
+      "attempts": 0,
       "revision": "e4549aed18a18f8e"
     },
     {
@@ -427,6 +427,6 @@
       "revision": "80621ee5638af0a8"
     }
   ],
-  "checkedAt": "2026-12-15T02:48:17Z",
-  "updatedAt": "2026-12-15T02:48:17Z"
+  "checkedAt": "2026-12-16T10:12:47Z",
+  "updatedAt": "2026-12-16T10:12:47Z"
 }
